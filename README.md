@@ -75,5 +75,5 @@ I'm a business graduate (BBA, International Business & Marketing) currently purs
 
 <!-- ============ FOOTER ============ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&pause=1000&color=00D4FF&center=true&vCenter=true&width=520&lines=%3E+Ship+AI+people+can+verify_;%3E+End+of+profile.exe+%E2%80%94+thanks+for+scrolling_" alt="footer"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&pause=1000&color=00D4FF&center=true&vCenter=true&repeat=false&width=520&lines=Thanks+for+scrolling+%F0%9F%98%8A" alt="footer"/>
 </p>
