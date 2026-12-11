@@ -41,8 +41,6 @@ I'm a business graduate (BBA, International Business & Marketing) currently purs
 
 ## 💻 Tech Stack
 
-*Icon only — hover to identify, click to visit the official site.*
-
 ### 🧠 AI / ML / LLMs
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" height="45" alt="Python"/></a>&nbsp;&nbsp;&nbsp;
