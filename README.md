@@ -81,16 +81,7 @@ I'm a business graduate (BBA, International Business & Marketing) currently purs
 
 ### 💼 Business & Product Skills
 
-<p align="left">
-  <img src="https://api.iconify.design/mdi/chat-processing.svg?color=%238B5CF6" height="45" title="LLM Prompt Design" alt="LLM Prompt Design"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/database-search.svg?color=%2300D4FF" height="45" title="Natural Language → SQL" alt="NL to SQL"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/shield-check.svg?color=%23EC4899" height="45" title="LLM Guardrails" alt="LLM Guardrails"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/bullseye-arrow.svg?color=%23F97316" height="45" title="KPI Definition" alt="KPI Definition"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/clipboard-text.svg?color=%236B7280" height="45" title="Requirements &amp; User Stories" alt="Requirements and User Stories"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/store-search.svg?color=%233B82F6" height="45" title="Market Research" alt="Market Research"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/account-multiple-plus.svg?color=%230077B5" height="45" title="Lead Generation" alt="Lead Generation"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/presentation.svg?color=%23F59E0B" height="45" title="Stakeholder Storytelling" alt="Stakeholder Storytelling"/>&nbsp;&nbsp;&nbsp;
-</p>
+<p align="left"> <img src="https://api.iconify.design/tabler/message-chatbot.svg?color=%238B5CF6&height=45" height="45" title="LLM Prompt Design" alt="LLM Prompt Design"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/database-search.svg?color=%2300D4FF&height=45" height="45" title="Natural Language → SQL" alt="NL to SQL"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/shield-check.svg?color=%23EC4899&height=45" height="45" title="LLM Guardrails" alt="LLM Guardrails"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/target-arrow.svg?color=%23F97316&height=45" height="45" title="KPI Definition" alt="KPI Definition"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/clipboard-list.svg?color=%236B7280&height=45" height="45" title="Requirements &amp; User Stories" alt="Requirements and User Stories"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/report-search.svg?color=%233B82F6&height=45" height="45" title="Market Research" alt="Market Research"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/user-plus.svg?color=%230077B5&height=45" height="45" title="Lead Generation" alt="Lead Generation"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/presentation-analytics.svg?color=%23F59E0B&height=45" height="45" title="Stakeholder Storytelling" alt="Stakeholder Storytelling"/>&nbsp;&nbsp;&nbsp; </p>
 
 ---
 
