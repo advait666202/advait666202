@@ -81,16 +81,7 @@ I'm a business graduate (BBA, International Business & Marketing) currently purs
 
 ### 💼 Business & Product Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/LLM_Prompt_Design-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Prompt Design"/>
-  <img src="https://img.shields.io/badge/NL%E2%86%92SQL-00D4FF?style=for-the-badge&logo=databricks&logoColor=white" alt="Natural Language to SQL"/>
-  <img src="https://img.shields.io/badge/LLM_Guardrails-EC4899?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="LLM Guardrails"/>
-  <img src="https://img.shields.io/badge/KPI_Definition-F97316?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="KPI Definition"/>
-  <img src="https://img.shields.io/badge/Requirements_%26_User_Stories-6B7280?style=for-the-badge&logo=notion&logoColor=white" alt="Requirements & User Stories"/>
-  <img src="https://img.shields.io/badge/Market_Research-3B82F6?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Market Research"/>
-  <img src="https://img.shields.io/badge/Lead_Generation-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Lead Generation"/>
-  <img src="https://img.shields.io/badge/Stakeholder_Storytelling-F59E0B?style=for-the-badge&logo=googleslides&logoColor=white" alt="Stakeholder Storytelling"/>
-</p>
+<p align="left"> <img src="https://api.iconify.design/tabler/message-chatbot.svg?color=%238B5CF6&height=45" height="45" title="LLM Prompt Design" alt="LLM Prompt Design"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/database-search.svg?color=%2300D4FF&height=45" height="45" title="Natural Language → SQL" alt="NL to SQL"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/shield-check.svg?color=%23EC4899&height=45" height="45" title="LLM Guardrails" alt="LLM Guardrails"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/target-arrow.svg?color=%23F97316&height=45" height="45" title="KPI Definition" alt="KPI Definition"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/clipboard-list.svg?color=%236B7280&height=45" height="45" title="Requirements &amp; User Stories" alt="Requirements and User Stories"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/report-search.svg?color=%233B82F6&height=45" height="45" title="Market Research" alt="Market Research"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/user-plus.svg?color=%230077B5&height=45" height="45" title="Lead Generation" alt="Lead Generation"/>&nbsp;&nbsp;&nbsp; <img src="https://api.iconify.design/tabler/presentation-analytics.svg?color=%23F59E0B&height=45" height="45" title="Stakeholder Storytelling" alt="Stakeholder Storytelling"/>&nbsp;&nbsp;&nbsp; </p>
 
 ---
 
