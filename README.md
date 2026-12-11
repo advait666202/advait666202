@@ -41,43 +41,17 @@ I'm a business graduate (BBA, International Business & Marketing) currently purs
 
 ## 💻 Tech Stack
 
-### 🧠 AI / ML / LLMs
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" height="45" alt="Python"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://huggingface.co" target="_blank" rel="noreferrer" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="45" alt="Hugging Face"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://huggingface.co/google/flan-t5-base" target="_blank" rel="noreferrer" title="FLAN-T5 (Google Research)"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" height="45" alt="FLAN-T5"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer" title="TensorFlow"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="45" alt="TensorFlow"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pytorch.org" target="_blank" rel="noreferrer" title="PyTorch"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" height="45" alt="PyTorch"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://keras.io" target="_blank" rel="noreferrer" title="Keras"><img src="https://cdn.simpleicons.org/keras/D00000" height="45" alt="Keras"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://scikit-learn.org" target="_blank" rel="noreferrer" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="45" alt="scikit-learn"/></a>&nbsp;&nbsp;&nbsp;
-</p>
+🧠 AI / ML / LLMs
+<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/python.svg?color=%233776AB" height="45" title="Python" alt="Python"/></a>&nbsp;&nbsp;&nbsp; <a href="https://huggingface.co" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/huggingface.svg?color=%23FFD21E" height="45" title="Hugging Face" alt="Hugging Face"/></a>&nbsp;&nbsp;&nbsp; <a href="https://huggingface.co/google/flan-t5-base" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/google.svg?color=%234285F4" height="45" title="FLAN-T5 (Google Research)" alt="FLAN-T5 (Google Research)"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/tensorflow.svg?color=%23FF6F00" height="45" title="TensorFlow" alt="TensorFlow"/></a>&nbsp;&nbsp;&nbsp; <a href="https://pytorch.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/pytorch.svg?color=%23EE4C2C" height="45" title="PyTorch" alt="PyTorch"/></a>&nbsp;&nbsp;&nbsp; <a href="https://keras.io" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/keras.svg?color=%23D00000" height="45" title="Keras" alt="Keras"/></a>&nbsp;&nbsp;&nbsp; <a href="https://scikit-learn.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%23F7931E" height="45" title="scikit-learn" alt="scikit-learn"/></a>&nbsp;&nbsp;&nbsp; </p>
 
-### 📊 Data & Analytics
-<p align="left">
-  <a href="https://pandas.pydata.org" target="_blank" rel="noreferrer" title="pandas"><img src="https://cdn.simpleicons.org/pandas/150458" height="45" alt="pandas"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://numpy.org" target="_blank" rel="noreferrer" title="NumPy"><img src="https://cdn.simpleicons.org/numpy/013243" height="45" alt="NumPy"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://matplotlib.org" target="_blank" rel="noreferrer" title="Matplotlib"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" height="45" alt="Matplotlib"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://plotly.com" target="_blank" rel="noreferrer" title="Plotly"><img src="https://cdn.simpleicons.org/plotly/3F4F75" height="45" alt="Plotly"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://mlflow.org" target="_blank" rel="noreferrer" title="MLflow"><img src="https://cdn.simpleicons.org/mlflow/0194E2" height="45" alt="MLflow"/></a>
-</p>
+📊 Data & Analytics
+<p align="left"> <a href="https://pandas.pydata.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23E70488" height="45" title="pandas" alt="pandas"/></a>&nbsp;&nbsp;&nbsp; <a href="https://numpy.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/numpy.svg?color=%234DABCF" height="45" title="NumPy" alt="NumPy"/></a>&nbsp;&nbsp;&nbsp; <a href="https://matplotlib.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/mdi/chart-areaspline.svg?color=%231F77B4" height="45" title="Matplotlib" alt="Matplotlib"/></a>&nbsp;&nbsp;&nbsp; <a href="https://plotly.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/plotly.svg?color=%237A76FF" height="45" title="Plotly" alt="Plotly"/></a>&nbsp;&nbsp;&nbsp; <a href="https://mlflow.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/mlflow.svg?color=%230194E2" height="45" title="MLflow" alt="MLflow"/></a>&nbsp;&nbsp;&nbsp; </p>
 
-### 🗄️ Databases
-<p align="left">
-  <a href="https://www.sqlite.org" target="_blank" rel="noreferrer" title="SQLite"><img src="https://cdn.simpleicons.org/sqlite/003B57" height="45" alt="SQLite"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mysql.com" target="_blank" rel="noreferrer" title="MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" height="45" alt="MySQL"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mongodb.com" target="_blank" rel="noreferrer" title="MongoDB"><img src="https://cdn.simpleicons.org/mongodb/47A248" height="45" alt="MongoDB"/></a>&nbsp;&nbsp;&nbsp;
-</p>
+🗄️ Databases
+<p align="left"> <a href="https://www.sqlite.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/sqlite.svg?color=%230F80CC" height="45" title="SQLite" alt="SQLite"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.mysql.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%234479A1" height="45" title="MySQL" alt="MySQL"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%2347A248" height="45" title="MongoDB" alt="MongoDB"/></a>&nbsp;&nbsp;&nbsp; </p>
 
-### 🚀 Deployment & Tooling
-<p align="left">
-  <a href="https://www.gradio.app" target="_blank" rel="noreferrer" title="Gradio"><img src="https://avatars.githubusercontent.com/u/51063788?s=200" height="45" alt="Gradio"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://huggingface.co/spaces" target="_blank" rel="noreferrer" title="Hugging Face Spaces"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="45" alt="HF Spaces"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" height="45" alt="Docker"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer" title="Git"><img src="https://cdn.simpleicons.org/git/F05032" height="45" alt="Git"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com" target="_blank" rel="noreferrer" title="GitHub"><img src="https://cdn.simpleicons.org/github/ffffff" height="45" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/339933" height="45" alt="Node.js"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://daringfireball.net/projects/markdown/" target="_blank" rel="noreferrer" title="Markdown"><img src="https://cdn.simpleicons.org/markdown/ffffff" height="45" alt="Markdown"/></a>&nbsp;&nbsp;&nbsp;
-</p>
+🚀 Deployment & Tooling
+<p align="left"> <a href="https://www.gradio.app" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/gradio.svg?color=%23F97316" height="45" title="Gradio" alt="Gradio"/></a>&nbsp;&nbsp;&nbsp; <a href="https://huggingface.co/spaces" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/huggingface.svg?color=%23FFD21E" height="45" title="Hugging Face Spaces" alt="Hugging Face Spaces"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/docker.svg?color=%232496ED" height="45" title="Docker" alt="Docker"/></a>&nbsp;&nbsp;&nbsp; <a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/git.svg?color=%23F05032" height="45" title="Git" alt="Git"/></a>&nbsp;&nbsp;&nbsp; <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/github.svg?color=%238B949E" height="45" title="GitHub" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp; <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%235FA04E" height="45" title="Node.js" alt="Node.js"/></a>&nbsp;&nbsp;&nbsp; <a href="https://daringfireball.net/projects/markdown/" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/markdown.svg?color=%238B949E" height="45" title="Markdown" alt="Markdown"/></a>&nbsp;&nbsp;&nbsp; </p>
 
 ### 💼 Business & Product Skills
 
